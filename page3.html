@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipe Guide</title>
+    <link rel="stylesheet" href="seasonal.css">
+</head>
+
+<body style="margin-left: 25px; margin-right: 25px;">
+    <div class="header">
+        <h4><a href="index.html" style="font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; color:plum">Back to Home Page</a></h4> 
+        </div>
+    <h1 style="font-size: 60px; font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif; color:purple; text-align: center;">Recipes</h1>
+<img src="veggiebanner.png" style=" margin-left: auto; margin-right: auto; width: 100%;">
+
+    <div class="filters">
+        <div>
+            <h4
+                style="font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; color:rgb(60, 169, 60);">
+                Dietary Preferences</h4>
+            <label>
+                <input type="checkbox" id="filter-vegetarian"> Vegetarian
+            </label>
+            <label>
+                <input type="checkbox" id="filter-vegan"> Vegan
+            </label>
+            <label>
+                <input type="checkbox" id="filter-GF"> Gluten Free
+            </label>
+        </div>
+        <h2
+            style="margin-left: 10%; font-style:italic; font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; color:forestgreen; ">                     
+         Season:</h2>
+        <label>
+            <input type="checkbox" id="filter-fall"> Autumn Produce 🍁
+        </label>
+        <label>
+            <input type="checkbox" id="filter-winter"> Winter Produce ❄️
+        </label>
+        <label>
+            <input type="checkbox" id="filter-spring"> Spring Produce 🥬
+        </label>
+        <label>
+            <input type="checkbox" id="filter-summer"> Summer Produce 🍓
+        </label>
+    </div>
+
+    <button type="submit" class="filter-btn">Filter Recipes</button>
+
+    </div>
+
+    <ul class="recipe-list" id="recipe-list">
+        <li class="recipe-item" data-vegetarian="true" data-gluten-free="true" data-vegan="false" data-fall="true"
+            data-winter="false" data-summer="false" data-spring="false">
+            <a href="https://www.thespicehouse.com/blogs/recipes/german-style-sweet-sour-red-cabbage">German Style Sweet
+                & Sour Red Cabbage</a>
+            <br>
+            <img src="German_Style_Sweet_Sour_Red_Cabbage_720x.webp">
+        </li>
+        <li class="recipe-item" data-vegetarian="false" data-gluten-free="true" data-vegan="false" data-fall="true"
+            data-winter="false" data-summer="false" data-spring="false">
+            <a href="https://www.deliciousorchardsnj.com/autumn-harvest-stuffed-portobello-mushrooms/">Autumn Harvest
+                Stuffed Portobello Mushrooms</a>
+            <br>
+            <img src="Autumn-Harvest-Stuffed-Portobello-Mushrooms.jpg">
+        </li>
+        <li class="recipe-item" data-vegetarian="true" data-gluten-free="true" data-vegan="true" data-fall="true"
+            data-winter="false" data-summer="false" data-spring="false">
+            <a href="https://www.mondaycampaigns.org/meatless-monday/recipes/butternut-squash-apple-burgers">Butternut
+                Squash Apple Burgers</a>
+                <br>
+            <img src="butternut-squash-apple-burgers.jpg">
+        </li>
+        <li class="recipe-item" data-vegetarian="true" data-gluten-free="true" data-vegan="false" data-fall="false"
+            data-winter="true" data-summer="false" data-spring="false">
+            <a href="https://simmeringstarfruit.com/2025/12/30/creamy-leek-potato-soup/">Creamy Leek Potato Soup</a>
+            <br>
+            <img src="potato-leek-soup-14.jpg">
+        </li>
+        <li class="recipe-item" data-vegetarian="true" data-gluten-free="true" data-vegan="false" data-fall="true"
+            data-winter="true" data-summer="false" data-spring="false">
+            <a href="https://simmeringstarfruit.com/2024/03/11/roasted-root-vegetables-with-whipped-feta-dip/">Roasted
+                Root Vegetables with Whipped Feta Dip</a>
+                <br>
+            <img src="roots-platter-with-whipped-feta-6a.jpg">
+        </li>
+        <li class="recipe-item" data-vegetarian="false" data-gluten-free="false" data-vegan="false" data-fall="false"
+            data-winter="true" data-summer="false" data-spring="false">
+            <a href="https://askthefoodgeek.com/minestrone-soup/#Recipe">Winter Minestrone</a>
+            <br>
+            <img src="minestrone-root-vegetables-pesto-1536x1536.webp">
+        </li>
+        <li class="recipe-item" data-vegetarian="true" data-gluten-free="true" data-vegan="true" data-fall="true"
+            data-winter="true" data-summer="false" data-spring="false">
+            <a href="https://www.resplendentkitchen.com/vegan-polenta-with-roasted-mushrooms/">Vegan Mushroom
+                Polenta</a>
+                <br>
+            <img src="Creamy-Vegan-Polenta-with-Roasted-Oyster-Mushrooms-in-a-Two-Bowls.jpg">
+        </li>
+        <li class="recipe-item" data-vegetarian="true" data-gluten-free="true" data-vegan="true" data-fall="false"
+            data-winter="false" data-summer="false" data-spring="true">
+            <a href="https://www.harryanddavid.com/articles/recipes/pear-pumpkin-soup">Pear and Pumpkin Soup</a>
+            <br>
+            <img src="Pear-Pumpkin-Soup-Glam-2.webp">
+        </li>
+        <li class="recipe-item" data-vegetarian="true" data-gluten-free="true" data-vegan="false" data-fall="false"
+            data-winter="false" data-summer="false" data-spring="true">
+            <a
+                href="https://www.harryanddavid.com/articles/recipes/spring-roasted-vegetables-with-homemade-yogurt-dips">Roasted
+                Spring Veggies with Yogurt Dip</a>
+                <br>
+            <img src="Baby-Vegetable-Platter-Dips-Glam-Vertical.webp">
+        </li>
+        <li class="recipe-item" data-vegetarian="false" data-gluten-free="true" data-vegan="false" data-fall="false"
+            data-winter="false" data-summer="false" data-spring="true">
+            <a href="https://www.allrecipes.com/recipe/228824/lemon-asparagus-risotto/">Lemon Asparagus Risotto</a>
+            <br>
+            <img src="28824-lemon-asparagus-risotto-PICS-beauty-4x3-7feb7c46d2c944cf9944a9649e38a045.webp">
+        </li>
+        <li class="recipe-item" data-vegetarian="true" data-gluten-free="true" data-vegan="false" data-fall="false"
+            data-winter="false" data-summer="true" data-spring="false">
+            <a href="https://pinchofyum.com/smoky-beans-greens-tacos-with-aji-verde">Aji Verde Veg and Greens Tacos</a>
+            <br>
+            <img src="Beans-and-Greens-Tacos-5.webp">
+        </li>
+        <li class="recipe-item" data-vegetarian="false" data-gluten-free="true" data-vegan="false" data-fall="false"
+            data-winter="false" data-summer="true" data-spring="false">
+            <a href="https://pinchofyum.com/salmon-with-basil-sauce-and-tomato-salad">Basil-Tomato Salmon</a>
+            <br>
+            <img src="Salmon-with-Basil-Sauce-1-2.webp">
+        </li>
+        <li class="recipe-item" data-vegetarian="true" data-gluten-free="true" data-vegan="true" data-fall="false"
+            data-winter="false" data-summer="true" data-spring="false">
+            <a href="https://pinchofyum.com/one-pan-farro-with-tomatoes-and-kale">One Pan Kale-Tomato Farro</a>
+            <br>
+            <img src="One-Pot-Farro-3.webp">
+        </li>
+        <li class="recipe-item" data-vegetarian="false" data-gluten-free="true" data-vegan="false" data-fall="false"
+            data-winter="false" data-summer="true" data-spring="false">
+            <a href="https://pinchofyum.com/summer-chipotle-chicken-cobb-salad-with-cilantro-vinaigrette">Chipotle Cobb
+                Salad</a>
+                <br>
+            <img src="Summer-Cobb-Salad-in-Bowl.webp">
+        </li>
+    </ul>
+
+    <p class="no-results" id="no-results">No recipes match the selected filters.</p>
+
+    <script>
+        function applyRecipeFilter(event) {
+            if (event) event.preventDefault();
+
+            // Separate dietary filters from seasonal filters
+            const dietaryMap = [
+                { checkboxId: 'filter-vegetarian', attr: 'data-vegetarian' },
+                { checkboxId: 'filter-vegan', attr: 'data-vegan' },
+                { checkboxId: 'filter-GF', attr: 'data-gluten-free' }
+            ];
+
+            const seasonMap = [
+                { checkboxId: 'filter-fall', attr: 'data-fall' },
+                { checkboxId: 'filter-winter', attr: 'data-winter' },
+                { checkboxId: 'filter-spring', attr: 'data-spring' },
+                { checkboxId: 'filter-summer', attr: 'data-summer' }
+            ];
+
+            // Get active dietary attributes
+            const activeDietary = dietaryMap
+                .filter(item => document.getElementById(item.checkboxId)?.checked)
+                .map(item => item.attr);
+
+            // Get active seasonal attributes
+            const activeSeasons = seasonMap
+                .filter(item => document.getElementById(item.checkboxId)?.checked)
+                .map(item => item.attr);
+
+            const recipes = document.querySelectorAll('.recipe-item');
+            const noResults = document.getElementById('no-results');
+            let visibleCount = 0;
+
+            recipes.forEach(recipe => {
+                // Must match ANY selected season (or show all seasons if none are checked)
+                const matchesSeason = activeSeasons.length === 0 || activeSeasons.some(attr => {
+                    return (recipe.getAttribute(attr) || '').trim().toLowerCase() === 'true';
+                });
+
+                // Must match ANY selected dietary preference (or show all diets if none are checked)
+                const matchesDietary = activeDietary.length === 0 || activeDietary.some(attr => {
+                    return (recipe.getAttribute(attr) || '').trim().toLowerCase() === 'true';
+                });
+
+                // Only show recipes that satisfy BOTH the selected season and selected dietary preferences
+                if (matchesSeason && matchesDietary) {
+                    recipe.style.removeProperty('display');
+                    visibleCount++;
+                } else {
+                    recipe.style.setProperty('display', 'none', 'important');
+                }
+            });
+
+            if (noResults) {
+                noResults.style.display = visibleCount === 0 ? 'block' : 'none';
+            }
+        }
+
+        // Attach click listener to .filter-btn whether script loads before or after DOMContentLoaded
+        function initRecipeFilter() {
+            const filterBtn = document.querySelector('.filter-btn');
+            if (filterBtn) {
+                filterBtn.addEventListener('click', applyRecipeFilter);
+            }
+        }
+
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', initRecipeFilter);
+        } else {
+            initRecipeFilter();
+        }
+    </script>
+</body>
+<footer class="footer">
+  <h4
+    style="text-align:right; font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; color:palevioletred">
+    Made by Liza Teleguine: CS1080 Final Project</h4>
+  <h3
+    style="text-align: left; font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; color:purple">
+    Eating Seasonal Non-Profit Organization. Published Novermber 2026.</h3>
+</footer>
+
+</html>

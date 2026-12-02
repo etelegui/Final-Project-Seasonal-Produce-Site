@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foods of the Seasons</title>
+    <link rel="stylesheet" href="seasonal.css">
+</head>
+
+<body>
+    <div class="header">
+        <h4><a href="index.html"
+                style="font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; color:plum">Back
+                to Home Page</a></h4>
+    </div>
+    <br>
+
+    <form>
+        <label for="region"
+            style="font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif; color:green;font-size:larger">Choose
+            your region of mainland U.S.A. for a more specific list of produce!:</label>
+        <select id="region">
+            <option value="NW">Northwest</option>
+            <option value="SW">Southwest</option>
+            <option value="NC">North Central</option>
+            <option value="SC">South Central</option>
+            <option value="MW">Midwest</option>
+            <option value="NE">Northeast</option>
+            <option value="SE">Souteast</option>
+        </select>
+        <h4
+            style="font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;">
+            <ul>
+                <li><span style="color:darkgreen">Northwest</span>: WA, OR, ID</li>
+                <li><span style="color:chocolate">Southwest</span>: CA, NV, AZ, UT</li>
+                <li><span style="color:goldenrod">North Central</span>: MT, WY, CO, ND, SD, NE, KS, MN, IA, MO</li>
+                <li><span style="color:saddlebrown">South Central</span>: NM, OK, TX, AR, LA</li>
+                <li><span style="color:indigo">Midwest</span>: WI, MI, IL, IN, OH, KY</li>
+                <li><span style="color:teal">Northeast</span>: ME, VT, NH, MA, CT, RI, NY, NJ, PA, MD, DE</li>
+                <li> <span style="color:darkmagenta">Southeast</span>: WV, VA, NC, SC, TN, GA, FL, AL, MS</li>
+            </ul>
+        </h4>
+
+        <button type="submit" style="margin-left:25px">Submit</button>
+
+    </form>
+    <br>
+
+
+    <div>
+        <div id="NW-table-container" class="region-section" style="font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif; color:darkgreen"> Northwest</div>
+        <div id="SW-table-container" class="region-section" style="font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif; color:chocolate">Southwest</div>
+        <div id="NC-table-container" class="region-section" style="font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif; color:goldenrod">North Central</div>
+        <div id="SC-table-container" class="region-section" style="font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif; color:saddlebrown">South Central</div>
+        <div id="MW-table-container" class="region-section" style="font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif; color:indigo">Midwest</div>
+        <div id="NE-table-container" class="region-section"style="font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif; color:teal">Northeast</div>
+        <div id="SE-table-container" class="region-section"style="font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif; color:darkmagenta">Southeast</div>
+     </div>   
+
+        <script>
+const NWProduceData = [
+            {
+                name: "Spring",
+                className: "spring",
+                items: ["Asparagus", "Lettuces", "Radishes", "Rhubarb"]
+            },
+            {
+                name: "Summer",
+                className: "summer",
+                items: [
+                    "Apples", "Apricots", "Asparagus", "Beets", "Blackberries",
+                    "Blueberries", "Boysenberries", "Cherries", "Cucumbers",
+                    "Eggplant", "Gooseberries", "Lettuces/greens", "Nectarines",
+                    "Peaches", "Peas", "Raspberries", "Rhubarb", "Strawberries",
+                    "String beans", "Summer squash", "Sweet corn", "Tomatoes"
+                ]
+            },
+            {
+                name: "Fall",
+                className: "fall",
+                items: [
+                    "Apples", "Beets", "Brussels sprouts", "Cabbage", "Figs",
+                    "Grapes", "Leeks", "Melons", "Pears", "Plums",
+                    "Pumpkins and gourds", "Rutabagas", "Tomatoes", "Winter squash"
+                ]
+            },
+            {
+                name: "Winter",
+                className: "winter",
+                items: ["Apples", "Leeks", "Rutabagas", "Winter squash"]
+            }
+        ];
+
+        const SWProduceData = [
+            {
+                name: "Spring",
+                className: "spring",
+                items: ["Asparagus","Beets","Broccoli","Brussels sprouts","Cabbage","Cauliflower","Cucumbers","Leeks","Lettuces & greens","Mandarins","Oranges","Peas","Radishes","Strawberries","Turnips"]
+            },
+            {
+                name: "Summer",
+                className: "summer",
+                items: [
+                    "Apricots","Artichokes","Beets","Blackberries","Blueberries",
+                    "Boysenberries","Broccoli","Cabbage","Cauliflower","Cherries",
+                    "Cucumbers","Eggplant","Figs","Grapes","Lettuces & greens","Melons",
+                    "Nectarines","Okra","Peaches","Peas","Plums","Radishes","Raspberries",
+                    "Rhubarb","Strawberries","String beans","Summer & Winter squash",
+                    "Sweet corn","Tomatoes","Turnips"
+                ]
+        
+            },
+            {
+                name: "Fall",
+                className: "fall",
+                items: [
+                    "Almonds","Apples","Artichokes","Beets","Broccoli","Cabbage",
+                    "Dates","Figs","Grapes","Lettuces & greens","Mandarins","Melons",
+                    "Parsnips","Pears","Persimmons","Plums","Pumpkins & gourds",
+                    "Radishes","Rhubarb","Rutabagas","Strawberries","Summer & Winter squash",
+                    "Sunchokes","Sweet corn","Tomatoes","Turnips","Walnuts"
+                ]
+            },
+            {
+                name: "Winter",
+                className: "winter",
+                items: ["Beets","Broccoli","Cabbage","Grapefruit","Horseradish","Kumquats",
+                "Leeks","Mandarins","Oranges","Parsnips","Radishes","Rutabagas","Salsify",
+                "Tangerines","Walnuts"]
+            }
+        ];
+
+        const NCProduceData = [
+            {
+                name: "Spring",
+                className: "spring",
+                items: ["Asparagus","Beets","Horseradish","Lettuces & greens","Parsnips","Peas"]
+            },
+            {
+                name: "Summer",
+                className: "summer",
+                items: [
+                    "Blackberries","Blueberries","Boysenberries","Broccoli","Cabbage",
+                    "Cauliflower","Cherries","Cucumbers","Eggplant","Gooseberries","Grapes",
+                    "Melons","Nectarines","Peaches","Peas","Raspberries","Rhubarb"
+                    ,"Strawberries","String beans","Summer squash","Sweet corn","Tomatoes"
+                ]
+            },
+            {
+                name: "Fall",
+                className: "fall",
+                items: [
+                    "Apples","Beets","Broccoli","Cabbage","Cauliflower","Cucumbers","Eggplant",
+                    "Grapes","Lettuces & greens","Melons","Okra","Pears","Plums","Pumpkins",
+                    "Radishes","Rhubarb","String beans","Summer & Winter squash",
+                    "Sweet corn","Sweet potatoes","Tomatoes","Turnips"
+                ]
+            },
+            {
+                name: "Winter",
+                className: "winter",
+                items: ["Chicories","Horseradish","Salsify","Winter squash"]
+            }
+        ];
+
+        const SCProduceData = [
+            {
+                name: "Spring",
+                className: "spring",
+                items: ["Asparagus","Beets","Broccoli","Brussels sprouts",
+                "Cabbage","Cucumbers","Lettuces & greens","Peas",
+                "Radishes","Rhubarb","Strawberries","Turnips"]
+            },
+            {
+                name: "Summer",
+                className: "summer",
+                items: [
+                    "Apples","Blackberries","Blueberries","Cherries",
+                    "Cucumbers","Eggplant","Figs","Grapes","Melons",
+                    "Nectarines","Okra","Peaches","Plums","Raspberries","Strawberries",
+                    "String beans","Summer & Winter squash","Sweet corn","Tomatoes"
+                ]
+            },
+            {
+                name: "Fall",
+                className: "fall",
+                items: [
+                    "Apples","Beets","Broccoli","Brussels sprouts","Cabbage","Cauliflower",
+                    "Cucumbers","Eggplant","Figs, Grapes & Muscadines","Lettuces & greens",
+                    "Melons","Okra","Pears","Pecans","Persimmons","Pomegranates",
+                    "Pumpkins","Radishes","Squash","Sweet corn","Sweet potatoes","Tomatoes"
+                ]
+            },
+            {
+                name: "Winter",
+                className: "winter",
+                items: ["Beets","Cabbage","Cauliflower","Chicories","Grapefruit",
+                "Horseradish","Kumquats","Lettuces & greens","Mandarins","Oranges",
+                "Pecans","Radishes","Salsify","Sunchokes","Tangerines","Turnips"]
+            }
+        ];
+
+        const MWProduceData = [
+            {
+                name: "Spring",
+                className: "spring",
+                items: ["Asparagus","Cabbage","Lettuces & greens","Parsnips","Peas","Radishes","Rhubarbb"]
+            },
+            {
+                name: "Summer",
+                className: "summer",
+                items: [
+                    "Apples","Beets","Blackberries","Blueberries","Broccoli",
+                    "Cabbage","Cherries","Cucumbers","Currants","Eggplant","Gooseberries",
+                    "Lettuces & greens","Melons","Nectarines","Okra","Peaches",
+                    "Peas","Plums","Radishes","Raspberries","Rhubarb","Strawberries","String beans",
+                    "Summer squash","Sunchokes","Sweet corn","Tomatoes","Turnips"
+                ]
+            },
+            {
+                name: "Fall",
+                className: "fall",
+                items: [
+                    "Apples","Beets","Broccoli","Brussels sprouts","Cabbage","Cauliflower",
+                    "Cucumbers","Eggplant","Grapes","Leeks","Lettuces & greens",
+                    "Parsnips","Paw paws","Pears","Plums","Pumpkins","Radishes",
+                    "Rutabagas","Sorghum","Summer & Winter squash","Sweet corn",
+                    "Sweet potatoes","Tomatoes","Turnips"
+                ]
+            },
+            {
+                name: "Winter",
+                className: "winter",
+                items: ["Chicories","Horseradish","Salsify","Sweet potatoes","Winter squash"]
+            }
+        ];
+
+        const NEProduceData = [
+            {
+                name: "Spring",
+                className: "spring",
+                items: ["Asparagus","Fiddleheads","Garlic Scapes","Lettuces & greens",
+                "Radishes","Rhubarb"]
+            },
+            {
+                name: "Summer",
+                className: "summer",
+                items: [
+                    "Beets","Blackberries","Blueberries","Broccoli","Cabbage",
+                    "Cherries","Lettuces & greens","Lima beans","Melons",
+                    "Nectarines","Peaches","Peas","Radishes","Raspberries",
+                    "Rhubarb","Strawberries","String beans","Summer squash","Sweet corn","Tomatoes"
+                ]
+            },
+            {
+                name: "Fall",
+                className: "fall",
+                items: [
+                    "Apples","Beets","Broccoli","Brussels sprouts","Cabbage","Cauliflower",
+                    "Cranberries","Eggplant","Grapes","Melons","Parsnips","Pears",
+                    "Plums","Pumpkins & gourds","Radishes","Rutabagas","Sunchokes",
+                    "Sweet potatoes","Turnips","Winter squash"
+                ]
+            },
+            {
+                name: "Winter",
+                className: "winter",
+                items: ["Brussels sprouts","Cranberries","Horseradish","Leeks",
+                "Parsnips","Salsify","Sweet potatoes","Winter squash"]
+            }
+        ];
+
+        const SEProduceData = [
+            {
+                name: "Spring",
+                className: "spring",
+                items: ["Asparagus","Beets","Cabbage","Lettuces & greens","Peas","Radishes",
+                "Rhubarb","String beans","Turnips","Vidalia onions"]
+            },
+            {
+                name: "Summer",
+                className: "summer",
+                items: [
+                    "Apples","Apricots","Beets","Blackberries","Blueberries","Broccoli",
+                    "Cabbage","Cherries","Cucumbers","Eggplant","Grapes & Muscadines","Key limes",
+                    "Leeks","Lettuces & greens","Lima beans","Melons","Nectarines",
+                    "Okra","Peaches","Peas","Raspberries","Rhubarb","Strawberries","String beans",
+                    "Summer squash","Sweet corn","Tomatoes"
+                ]
+            },
+            {
+                name: "Fall",
+                className: "fall",
+                items: [
+                    "Beets","Broccoli","Brussels sprouts","Cabbage","Cucumbers",
+                    "Eggplant","Figs","Grapefruit","Grapes & Muscadines","Lettuces & greens",
+                    "Okra","Oranges","Paw paws","Pears","Peas","Pecans","Persimmons",
+                    "Pumpkins","Quince","Radishes","Rutabagas","Strawberries",
+                    "String beans","Summer & winter squash","Sweet corn","Sweet potatoes",
+                    "Tangerines","Tomatoes","Turnips"
+                ]
+            },
+            {
+                name: "Winter",
+                className: "winter",
+                items: ["Beets","Broccoli","Brussels sprouts","Cabbage","Grapefruit",
+                "Kumquats","Leeks","Lettuces & greens","Oranges","Radishes",
+                "Sweet potatoes","Tangerines","Turnips"]
+            }
+        ];
+        function buildTable(containerId, seasonsData) {
+            const container = document.getElementById(containerId);
+            const table = document.createElement('table');
+            const thead = document.createElement('thead');
+            const headerRow = document.createElement('tr');
+
+            seasonsData.forEach(season => {
+                const th = document.createElement('th');
+                th.textContent = season.name;
+                th.className = season.className;
+                headerRow.appendChild(th);
+            });
+
+            thead.appendChild(headerRow);
+            table.appendChild(thead);
+
+            const tbody = document.createElement('tbody');
+            const maxRows = Math.max(...seasonsData.map(s => s.items.length));
+
+            for (let rowIndex = 0; rowIndex < maxRows; rowIndex++) {
+                const tr = document.createElement('tr');
+
+                seasonsData.forEach(season => {
+                    const td = document.createElement('td');
+                    td.textContent = season.items[rowIndex] || "";
+                    tr.appendChild(td);
+                });
+
+                tbody.appendChild(tr);
+            }
+
+            table.appendChild(tbody);
+            container.appendChild(table);
+        }
+
+        function showRegion() {
+            const selectedValue = document.getElementById('region').value;
+            const sections = document.querySelectorAll('.region-section');
+
+            sections.forEach(section => {
+                if (section.id === selectedValue + '-table-container') {
+                    section.style.display = 'block';
+                } else {
+                    section.style.display = 'none';
+                }
+            });
+        }
+
+        document.addEventListener('DOMContentLoaded', function () {
+            buildTable('NW-table-container', NWProduceData);
+            buildTable('SW-table-container', SWProduceData);
+            buildTable('NC-table-container', NCProduceData);
+            buildTable('SC-table-container', SCProduceData);
+            buildTable('MW-table-container', MWProduceData);
+            buildTable('NE-table-container', NEProduceData);
+            buildTable('SE-table-container', SEProduceData);
+
+            showRegion();
+
+            document.querySelector('form').addEventListener('submit', function (e) {
+                e.preventDefault();
+                showRegion();
+            });
+
+        
+            document.getElementById('region').addEventListener('change', showRegion);
+        });
+
+        </script>
+        <br>
+        
+
+
+    <img src="producebyseason.jpg" style="max-width: 1000px; margin-left: 200px;"></img>
+
+
+</body>
+<footer class="footer">
+  <h4
+    style="text-align:right; font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; color:palevioletred">
+    Made by Liza Teleguine: CS1080 Final Project</h4>
+  <h3
+    style="text-align: left; font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; color:purple">
+    Eating Seasonal Non-Profit Organization. Published Novermber 2026.</h3>
+</footer>
+
+</html>
